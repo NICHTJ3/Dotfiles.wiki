@@ -10,6 +10,7 @@ Before restarting be sure to install and enable the dhcpcd service
 Note: You may need to install drivers for you respective graphics card for more information look [here](https://wiki.archlinux.org/index.php/xorg) in the driver installation section
 ```sh
 sudo pacman -S xorg
+sudo pacman -S xorg-xinit
 ```
 ### Installing a display manager
 - I3

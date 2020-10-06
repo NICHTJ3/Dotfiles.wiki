@@ -14,10 +14,19 @@ sudo pacman -S i3-gaps i3-status
 - BSPWM
 ```sh
 sudo pacman -S bspwm sxhkd
+# If you don't want to use my dotfiles you will have to copy the default configs using the below commands
+cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc   
+cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
+# You will also need to install the following
+sudo pacman -S urxvt dmenu
 ```
-- DWM
+- My DWM config
 ```sh
 git clone https://github.com/nichtj3/dwm
 cd dwm
 sudo make install
+sudo pacman -S sxhkd gnome-terminal firefox-developer-edition
 ```
+
+### Using my dotfiles
+#### TODO:

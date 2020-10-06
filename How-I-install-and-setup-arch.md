@@ -6,27 +6,7 @@
 ### Setting up grub
 Follow the instructions [here](https://wiki.archlinux.org/index.php/GRUB#Installation).
 Before restarting be sure to install and enable the dhcpcd service 
-### Installing xorg
-Note: You may need to install drivers for you respective graphics card for more information look [here](https://wiki.archlinux.org/index.php/xorg) in the driver installation section
-```sh
-sudo pacman -S xorg
-sudo pacman -S xorg-xinit
-```
-### Installing a display manager
-- I3
-```sh
-sudo pacman -S i3-gaps i3-status
-```
-- BSPWM
-```sh
-sudo pacman -S bspwm sxhkd
-```
-- DWM
-```sh
-git clone https://github.com/nichtj3/dwm
-cd dwm
-sudo make install
-```
+
 ### Creating a user
 ```sh
 useradd -md /home/username -G wheel,audio,video,optical,storage username
@@ -56,7 +36,7 @@ sudo systemctl enable docker
 sud usermod -aG docker username
 ```
 
-Installing my dotfiles
+Installing my terminal specific dotfiles
 ```sh
 git clone https://github.com/nichtj3/dotfiles
 cd dotfiles

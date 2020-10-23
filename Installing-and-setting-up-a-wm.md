@@ -29,4 +29,8 @@ sudo pacman -S sxhkd gnome-terminal firefox-developer-edition
 ```
 
 ### Using my dotfiles
-#### TODO:
+So far I only have a dotfiles profile setup for dwm, to install that run:
+```sh
+cd dotfiles
+./dots install -p dwm_arch
+```

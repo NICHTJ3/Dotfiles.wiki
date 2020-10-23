@@ -40,11 +40,11 @@ Installing my terminal specific dotfiles
 ```sh
 git clone https://github.com/nichtj3/dotfiles
 cd dotfiles
-./install shared
+./dots install -p wsl
 
-# This is because of a stupid line in my gitconfig that breaks git sometimes
+# This is because of a stupid line in my gitconfig that breaks antigen plugins sometimes
 rm ~/.gitconfig
 
 exec zsh
-./install shared
+./dots install git
 ```

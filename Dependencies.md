@@ -1,0 +1,11 @@
+git
+zsh
+lsd
+fnm
+  unzip
+  curl
+tmux
+neovim
+base16
+ruby
+perl

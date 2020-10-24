@@ -1,4 +1,6 @@
 ## Usefull notes
+### Notes for git config
+- You will want to edit the gitconfig as obviously it contains my information not yours
 ### You might want to install
 - [dwal](https://github.com/adi1090x/dynamic-wallpaper)
 - bc

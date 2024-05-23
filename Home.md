@@ -7,7 +7,7 @@
 ### Lock on suspend
 Install "xss-lock"
 __or__
-create a systemd service in file '/etc/systemd/system/suspend@.service'
+create a systemd service in file `/etc/systemd/system/suspend@.service`
 with content:
 ```sh
 [Unit]
